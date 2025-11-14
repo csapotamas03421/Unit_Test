@@ -1,0 +1,14 @@
+import pytest
+from calculator import sum, subtract, multiply, divide
+
+def test_sum():
+    assert sum(3, 5) == 8
+    assert sum(-1, 1) == 0
+    assert sum(-2, -3) == -5
+    assert sum (0, 0) == 0
+
+def test_subtract():
+    assert subtract(3, 5) == 8
+    assert subtract(-1, 1) == 0
+    assert subtract(-2, -3) == -5
+    assert subtract(0, 0) == 0
